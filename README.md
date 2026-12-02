@@ -9,6 +9,8 @@ Prácticas y evaluaciones de la materia de IA (2026).
 | `evaluacion-unidad1/` | Evaluación de la unidad 1 |
 | `practica-bdv/`, `practica-bdv2/`, `practica-bdv3/` | Bases de datos vectoriales (búsqueda, chunking, benchmark) |
 | `tienda-agricola/` | Agente de tienda agrícola |
+| `agente-vendedor-mcp/` | Agente vendedor (Gemini o Groq) con MCP de Google Calendar y salida estructurada |
+| `servicios-escolares/` | Asistente de Servicios Escolares: datos SQL y RAG del reglamento (`.zip`: material de referencia) |
 
 ## Configuración
 
